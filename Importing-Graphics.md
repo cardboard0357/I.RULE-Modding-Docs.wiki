@@ -18,4 +18,4 @@ and now you can take the texture page item and add it to a sprite
 
 ![image](https://github.com/cardboard0357/I.RULE-Modding-Docs/assets/109382728/502fba85-7ff5-45b4-ae67-224adb2db1ce)
 
-and there you have it we have finished this tutorial
+and there you have it now you can use this sprite for anything you want
