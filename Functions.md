@@ -1,3 +1,5 @@
+W.I.P page things may be incorrect
+
 # shoot tear
 
 ``shoot_tear(direction,actualdirection,speed,damage,tearstyle,tearheight)``
