@@ -2,7 +2,7 @@
 
 ``shoot_tear(direction,actualdirection,speed,damage,tearstyle,tearheight)``
 
-  tearstyles:
+  # tearstyles:
 
   1, blood
   2, frozen
