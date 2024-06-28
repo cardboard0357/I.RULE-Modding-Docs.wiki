@@ -1,6 +1,5 @@
 # shoot tear
-
-  shoot_tear(direction,actualdirection,speed,damage,tearstyle,tearheight)
+`` shoot_tear(direction,actualdirection,speed,damage,tearstyle,tearheight)
 
   tearstyles:
 
