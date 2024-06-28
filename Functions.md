@@ -4,7 +4,7 @@ W.I.P page things may be incorrect
 
 ``shoot_tear(direction,actualdirection,speed,damage,tearstyle,tearheight)``
 
-  ## tearstyles:
+  ## tearstyles
 
   1 = blood
 
