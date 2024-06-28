@@ -16,6 +16,10 @@ W.I.P page things may be incorrect
 
   5 = fiery
 
+# spawn_enemy()
+
+ `` spawn_enemy(x,y) ``
+
   7 = tornado
 
   8 = boomerang
