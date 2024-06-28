@@ -4,7 +4,7 @@
 
   ## tearstyles:
 
- `` 1 = blood
+  1 = blood
 
   2 = frozen
 
@@ -19,4 +19,3 @@
   8 = boomerang
 
   9 = egg
-``
