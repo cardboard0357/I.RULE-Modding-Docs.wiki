@@ -1,14 +1,14 @@
-shoot tear:
+# shoot tear:
 
-shoot_tear(direction,actualdirection,speed,damage,tearstyle,tearheight)
+  shoot_tear(direction,actualdirection,speed,damage,tearstyle,tearheight)
 
-tearstyles:
+  tearstyles:
 
-1, blood
-2, frozen
-3, steven
-4, specter
-5, fiery
-7, tornado
-8, boomerang
-9, egg
+  1, blood
+  2, frozen
+  3, steven
+  4, specter
+  5, fiery
+  7, tornado
+  8, boomerang
+  9, egg
